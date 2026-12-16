@@ -1,7 +1,6 @@
 # Fine-Tuning Qwen2.5-0.5B with LoRA: A Head-to-Head Post-Training Case Study
 
 **By Vamshi Krishna**  
-B.Tech, ECE & AI/ML Minor | CVR College of Engineering  
 Freelance ML Researcher | Software Developer
 
 ---
